@@ -1,21 +1,21 @@
 # DLC Assignment 1: Leakage-Free Data Preparation and MLP-Based Intrusion Detection
 
-Team: <names>
+## Team: Olzhas Yeltayev,Dastan Bakhralinov
 
-Data
+## Data
 CIC-IDS2017, archive MachineLearningCSV.zip (official CIC page), md5 checked.
 The dataset is NOT in this repository. Put the 8 CSV files in one folder and set
 the environment variable DLC_DATA_DIR to that folder
 (default in the notebook: /content/drive/MyDrive/dls).
 Intermediate files are written to DLC_DATA_DIR/processed.
 
- How to run
+## How to run
 1. Open DLC_Assignment1.ipynb in Google Colab (or Jupyter).
 2. Run the cells one by one, top to bottom: Setup, Task 1 ... Task 6.
 3. After a Colab restart: run Setup, then the cell "Resume from saved files"
    instead of Tasks 1 and 2 (Task 6 needs the raw table: run the loading cell of Task 1 again).
 
-Seeds
+## Seeds
 SEED = 42 (numpy, torch, random, scikit-learn). MLP: seeds 42, 43, 44.
 
 ## Versions
