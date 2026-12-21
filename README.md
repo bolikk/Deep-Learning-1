@@ -1,6 +1,6 @@
 # DLC Assignment 1: Leakage-Free Data Preparation and MLP-Based Intrusion Detection
 
-## Team: Olzhas Yeltayev,Dastan Bakhralinov
+## Team: Olzhas Yeltayev,Dastan Bakhralinov, Artur Galadiy
 
 ## Data
 CIC-IDS2017, archive MachineLearningCSV.zip (official CIC page), md5 checked.
